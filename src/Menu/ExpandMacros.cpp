@@ -413,6 +413,9 @@ LookupMacro(std::string_view name, bool &invalid) noexcept
     return CommonInterface::main_window->GetFullScreen() ? _("Off") : _("On");
   } else if (name == "ZoomAutoToggleActionName") {
     return GetMapSettings().auto_zoom_enabled ? C_("Status", "Manual") : C_("Status", "Auto");
+  } else if (name == "CircleZoomToggleActionName") {
+    return GetMapSettings().HasSeparateCirclingScale()
+      ? _("Off") : _("On");
   } else if (name == "TopologyToggleActionName" ||
              name == "TopographyToggleActionName") {
     return GetMapSettings().topography_enabled ? _("Hide") : _("Show");

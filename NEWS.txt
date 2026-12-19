@@ -2,6 +2,7 @@ Version 7.48 - not yet released
 * map
   - add a Manual circling zoom mode that remembers separate zoom
     levels for circling and cruise #3619
+  - add a Display menu button to switch circling zoom off and on
   - keep a pinch zoom made before entering or leaving a climb with
     the flight phase in which it was set
   - leaving a climb with circling zoom on restores the saved cruise

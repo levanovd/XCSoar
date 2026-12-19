@@ -780,6 +780,14 @@ location=2
 
 mode=Display1
 type=key
+data=5
+event=Zoom circlezoom show
+event=Zoom circlezoom toggle
+label=Circling zoom\n$(CircleZoomToggleActionName)
+location=4
+
+mode=Display1
+type=key
 data=6
 event=Zoom in
 label=+
